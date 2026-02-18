@@ -1,0 +1,231 @@
+* {
+    margin : 0px;
+    padding: 0px;
+    font-family: Arial Sans-serif;
+}
+
+body {
+    background: black;
+}
+
+header {
+    background: black;
+    min-height: 15%;
+    min-width: 100%;
+
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.flex
+{
+  display : flex;
+}
+
+.logo {
+    color: white;
+    font-size: 2em;
+    margin-top : 6%;
+    margin-left: 2%;
+}
+
+.logopic{
+    margin-left: 450px;
+    margin-top: 6%;
+}
+
+#logowan {
+    margin-right: 80px;
+}
+
+input {
+    width: 90%;
+    min-height: 90px;
+    margin-left: 40px;
+    border-radius: 80px;
+    border: none;
+    margin-top: 30px;
+    background: #fff3;
+    outline: none;
+    
+}
+
+#input {
+    font-size: 50px;
+    padding-left: 50px;
+    margin-left: 50px;
+    color: whitesmoke;
+}
+
+
+
+button{
+    justify-contents: center;
+    align-item: center;
+    width: 200px;
+    height: 60px;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 32%;
+    border: 2px solid gray;
+    border-radius: 30px;
+    background: #fff3;
+    color: white;
+}
+
+button:active {
+    box-shadow: 0 0px 30px white;
+    background: whitesmoke;
+    color: #333;
+    transition:  ease-in 0.2s;
+}
+
+img:active{
+    box-shadow: 0 0px 30px white;
+    color: #333;
+    transition:  ease-in 0.2s;
+}
+#all {
+    width: 100px;
+}
+
+#add {
+    width: 100px;
+}
+
+.menu {
+    margin-left: 40px;
+}
+
+.chat {
+    margin-top: 30px;
+    margin-left: 0px;
+    display: flex;
+    align-items: center;
+}
+
+#chat {
+    width: 180px;
+    height: 180px;
+    border: 3px solid white;
+    border-radius: 50%;
+    font-size: 6em;
+}
+
+#con1{
+    Width: 700px;
+    height: 50px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    box-shadow: 0 0px 10px gray; 
+    margin-top: 45px;
+    margin-left: 20px;
+}
+
+#con2{
+    Width: 500px;
+    height: 50px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    box-shadow: 0 0px 10px gray;
+    margin-top: 25px;
+    margin-left: 20px;
+    
+}
+
+.chat2 {
+    margin-top: 20px;
+    margin-left: 0px;
+    display: flex;
+    align-items: center;
+}
+
+footer{
+    background: #333;
+    min-height: 200px;
+    min-width: 100%;
+    margin-top: 30px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    z-index: 1000;
+}
+
+.footer{
+    margin: 0px;
+}
+
+#footpic{
+    margin-left: 10px;
+    margin-top: 30px;
+    padding-right: 70px;
+    padding-left: 70px;
+    
+}
+
+.text{
+    color: white;
+    display: flex; 
+}
+
+#h1{
+    padding-left: 90px;
+}
+
+#h2{
+    padding-left: 175px;
+}
+
+#h3{
+    padding-left: 130px;
+}
+
+#h4{
+    padding-left: 160px;
+}
+
+h2{
+    margin-top: 30px;
+}
+
+.below{
+    margin-bottom: 500px;
+    color: white;
+    margin-top: 100px;
+    font-size: 1.7em; 
+    text-align : center;
+}
+
+span {
+    font-weight: bold;
+}
+
+.float1{
+    padding-left: 80%;
+}
+
+.float1{
+    position: fixed;
+    top: 1300px;
+    right: 0px;
+    
+}
+
+.float2{
+    padding-left: 80%;
+}
+
+.float2{
+    position: fixed;
+    top:1500px;
+    right: 0px;
+}
